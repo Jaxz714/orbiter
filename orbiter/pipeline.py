@@ -24,7 +24,7 @@ class Pipeline:
         self.config = config
         self.engine = TransformEngine(
             api_key=config.api_key,
-            model=config.get("llm.model", "claude-sonnet-4-20250514"),
+            model=config.get("llm.model", "claude-sonnet-4-6"),
         )
 
     async def run(
