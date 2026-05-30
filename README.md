@@ -1,3 +1,5 @@
+[English](README.md) | [中文](README_CN.md)
+
 # 🌍 Orbiter
 
 **One-click multi-platform content distribution agent** — write once, publish everywhere with AI-optimized formatting.
