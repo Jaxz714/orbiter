@@ -1,0 +1,27 @@
+[project]
+name = "orbiter"
+version = "0.1.0"
+description = "One-click multi-platform content distribution agent — write once, publish everywhere with AI-optimized formatting for each platform."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.0",
+    "httpx>=0.27",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+    "anthropic>=0.40",
+    "jinja2>=3.1",
+    "pillow>=10.0",
+    "markdown>=3.5",
+]
+
+[project.scripts]
+orbiter = "orbiter.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["orbiter"]

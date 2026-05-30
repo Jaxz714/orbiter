@@ -1,0 +1,61 @@
+# Orbiter Configuration
+# Copy to ~/.orbiter/config.yaml and customize
+
+llm:
+  provider: anthropic
+  model: claude-sonnet-4-20250514
+  api_key: null  # Falls back to ANTHROPIC_API_KEY env var
+
+content:
+  default_language: zh
+  default_tone: professional  # professional | casual | academic | storytelling
+  default_audience: tech
+  source_format: markdown
+
+platforms:
+  weixin:
+    enabled: true
+    max_length: 20000
+    style: professional
+    include_cover: true
+    html_template: default
+
+  xiaohongshu:
+    enabled: true
+    max_length: 1000
+    max_images: 9
+    style: engaging
+    emoji_density: high
+    hashtag_count: 5
+
+  twitter:
+    enabled: true
+    max_length: 280
+    thread_mode: true
+    max_tweets: 10
+    include_media: true
+
+  zhihu:
+    enabled: true
+    max_length: 10000
+    style: analytical
+    include_references: true
+
+  linkedin:
+    enabled: true
+    max_length: 3000
+    style: professional
+    include_hashtags: true
+    hashtag_count: 5
+
+  reddit:
+    enabled: true
+    max_length: 10000
+    style: casual
+    include_tldr: true
+    target_subreddit: null
+
+output:
+  dir: ~/.orbiter/output
+  preview_format: terminal
+  save_all: true
